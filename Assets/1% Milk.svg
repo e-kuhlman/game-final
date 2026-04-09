@@ -1,0 +1,16 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="128" height="128" fill="white"/>
+<rect x="37.3334" y="28.4444" width="53.3333" height="88.8889" fill="#97CBEE"/>
+<path d="M62.7556 10.6667L37.3334 28.4444L90.6667 28.6222L62.7556 10.6667Z" fill="#97CBEE"/>
+<rect x="37.7334" y="59.0667" width="52.5333" height="16.2667" fill="white" stroke="#5B98C3" stroke-width="0.8"/>
+<g filter="url(#filter0_f_308_447)">
+<path d="M63.4054 67.0364H64.0115V67.6424H63.4054V67.0364ZM64.0115 67.0364H64.6175V67.6424H64.0115V67.0364ZM64.0115 67.6424H64.6175V68.2485H64.0115V67.6424ZM64.0115 68.2485H64.6175V68.8545H64.0115V68.2485ZM64.0115 68.8545H64.6175V69.4606H64.0115V68.8545ZM64.0115 69.4606H64.6175V70.0667H64.0115V69.4606ZM65.2218 69.4606H65.8279V70.0667H65.2218V69.4606ZM65.8279 68.8545H66.4339V69.4606H65.8279V68.8545ZM66.4339 68.2485H67.04V68.8545H66.4339V68.2485ZM67.04 67.6424H67.646V68.2485H67.04V67.6424ZM67.646 67.0364H68.2521V67.6424H67.646V67.0364ZM65.2218 67.0364H65.8279V67.6424H65.2218V67.0364ZM67.646 69.4606H68.2521V70.0667H67.646V69.4606Z" fill="#F24822"/>
+</g>
+<defs>
+<filter id="filter0_f_308_447" x="63.0054" y="66.6364" width="5.64668" height="3.8303" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.2" result="effect1_foregroundBlur_308_447"/>
+</filter>
+</defs>
+</svg>
